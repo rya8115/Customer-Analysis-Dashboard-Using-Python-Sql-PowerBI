@@ -1,58 +1,73 @@
-# Customer-Data_Analysis-Dashboard-Using-Python-Sql-PowerBI
-📊 Customer Behavior Analytics | Data Analytics Portfolio Project
+# 📊 Customer Behavior Analytics | End-to-End Data Analytics Project
 
-An end-to-end data analytics project focused on analyzing customer purchasing behavior and transforming raw data into actionable business insights using Python, SQL, and Power BI.
+This project focuses on analyzing customer purchasing behavior and transforming raw transactional data into meaningful business insights using Python, SQL, and Power BI.
 
-This project simulates a real-world analytics workflow followed by professional data analysts.
+The workflow simulates a real-world analytics process followed by data analysts, starting from data cleaning and exploratory analysis to dashboard creation and business reporting.
 
-🚀 Project Objective
+The project was built to understand customer trends, identify purchasing patterns, analyze product performance, and create interactive visualizations that support data-driven decision-making.
 
-The goal of this project is to:
+---
 
-Analyze customer shopping behavior
-Identify purchasing trends and customer segments
-Generate business insights from raw transactional data
-Build an interactive dashboard for data-driven decision-making.
+## 🚀 What This Project Covers
 
-🛠️ Tech Stack
-Python – Data Cleaning & EDA
-Pandas, NumPy – Data Processing
-SQL – Business Analysis & Queries
-Power BI – Dashboard & Visualization
-Jupyter Notebook – Workflow & Analysis
+- Data Cleaning & Preprocessing using Python  
+- Exploratory Data Analysis (EDA)  
+- SQL-based Business Analysis  
+- Customer Segmentation & Revenue Analysis  
+- Interactive Power BI Dashboard  
+- Business Insight Generation  
 
-📂 Project Workflow
-🔹 Data Cleaning & Exploration (Python)
-      Handled missing values and inconsistencies
-      Performed exploratory data analysis
-      Prepared data for SQL and visualization
+---
 
-🔹 Business Analysis (SQL)
-     Used SQL queries to analyze:
-     Customer spending patterns
-     Top-performing product categories
-     Revenue trends
-     Customer segmentation
+## 🛠️ Technologies Used
 
-🔹 Dashboard Creation (Power BI)
-    Built an interactive dashboard featuring:
-     Revenue Insights
-     Customer Trends
-     Product Performance
-     KPI Tracking
+- Python  
+- Pandas & NumPy  
+- SQL  
+- Power BI  
+- Jupyter Notebook  
 
-📈 Key Insights
-Identified high-value customer segments
-Analyzed demographic-based purchasing behavior
-Found top-performing product categories
-Generated insights for better business decisions
+---
 
-⚙️ How to Run
+## 📈 Key Insights
+
+- Identified high-value customer segments  
+- Analyzed customer spending behavior  
+- Discovered top-performing product categories  
+- Generated revenue and purchasing trend insights  
+- Built interactive business dashboards  
+
+---
+
+## 📂 Project Structure
+
+```bash
+├── data/
+├── notebooks/
+├── sql/
+├── dashboard/
+└── README.md
+```
+
+---
+
+## ⚙️ Getting Started
+
+```bash
 git clone <your-repository-link>
 cd <repository-name>
-Open the Jupyter Notebook
-Run SQL queries in your database
-Open the Power BI dashboard file
+```
 
-⭐ Support
-If you found this project useful, consider giving it a star ⭐ on GitHub.
+Open the Jupyter Notebook to run the analysis workflow, execute SQL queries in your preferred database environment, and explore the Power BI dashboard using the `.pbix` file.
+
+---
+
+## 🎯 Purpose of the Project
+
+This project was created to strengthen practical Data Analytics skills while demonstrating a complete end-to-end analytics workflow suitable for portfolio projects, internships, and entry-level analyst roles.
+
+---
+
+## ⭐ Support
+
+If you found this project useful, feel free to star ⭐ the repository.
